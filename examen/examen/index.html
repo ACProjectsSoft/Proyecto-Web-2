@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Primera Comunión 2027 | La Torre Sala de Eventos · Cartago</title>
+  <meta name="description" content="Celebraciones de Primera Comunión en La Torre Sala de Eventos, Cartago, Costa Rica. Decoración, banquete, fotografía y animación.">
+
+  <!-- Favicon alusivo (cáliz y hostia) -->
+  <link rel="icon" href="imagenes/favicon.png" type="image/png">
+
+  <!-- Bootstrap 5 desde la nube (obligatorio) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Hoja de estilos propia -->
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body id="inicio" data-bs-spy="scroll" data-bs-target="#menu-principal" data-bs-root-margin="0px 0px -45%" tabindex="0">
+
+  <!-- ================= ENCABEZADO + MENÚ ================= -->
+  <header>
+    <nav id="barra" class="navbar navbar-expand-xl fixed-top barra">
+      <div class="container">
+
+        <a class="navbar-brand marca" href="#inicio">
+          <img src="imagenes/favicon.png" alt="Logo Primera Comunión" width="42" height="42">
+          <span>La Torre <small>Comuniones 2027</small></span>
+        </a>
+
+        <!-- Menú hamburguesa personalizado -->
+        <button class="hamburguesa d-xl-none" type="button" data-bs-toggle="offcanvas"
+          data-bs-target="#panel-menu" aria-controls="panel-menu" aria-label="Abrir menú">
+          <span></span><span></span><span></span>
+        </button>
+
+        <!-- Panel lateral (en celular) / menú horizontal (en escritorio) -->
+        <div class="offcanvas offcanvas-end panel-menu" tabindex="-1" id="panel-menu" aria-labelledby="titulo-panel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="titulo-panel">Menú</h5>
+            <button type="button" class="cerrar-panel" data-bs-dismiss="offcanvas" aria-label="Cerrar">
+              <i class="bi bi-x-lg"></i>
+            </button>
+          </div>
+          <div class="offcanvas-body">
+            <ul id="menu-principal" class="navbar-nav ms-auto align-items-xl-center">
+              <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+              <li class="nav-item"><a class="nav-link" href="#nosotros">Nosotros</a></li>
+              <li class="nav-item"><a class="nav-link" href="#servicios">Servicios</a></li>
+              <li class="nav-item"><a class="nav-link" href="#galeria">Galería</a></li>
+              <li class="nav-item"><a class="nav-link" href="#experiencia">Video</a></li>
+              <li class="nav-item"><a class="nav-link" href="#programa">Programa</a></li>
+              <li class="nav-item"><a class="nav-link" href="#testimonios">Testimonios</a></li>
+
+              <!-- Submenú de 2 opciones con enlaces externos -->
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  Cómo llegar
+                </a>
+                <ul class="dropdown-menu submenu">
+                  <li>
+                    <a class="dropdown-item" href="https://maps.google.com/?cid=3621492797442465239" target="_blank" rel="noopener">
+                      <i class="bi bi-geo-alt-fill"></i> Google Maps
+                    </a>
+                  </li>
+                  <li>
+                    <a class="dropdown-item" href="https://waze.com/ul?ll=9.8591721,-83.9382562&amp;navigate=yes" target="_blank" rel="noopener">
+                      <i class="bi bi-sign-turn-right-fill"></i> Waze
+                    </a>
+                  </li>
+                </ul>
+              </li>
+
+              <li class="nav-item"><a class="nav-link btn-menu" href="#contactenos">Contáctenos</a></li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ================= BANNER ================= -->
+    <section class="banner" aria-label="Banner principal">
+      <div class="banner-fondo"></div>
+      <div class="banner-velo"></div>
+
+      <div class="container banner-texto">
+        <p class="banner-firma aparecer" style="--retraso:.2s">Un día lleno de fe</p>
+        <h1 class="aparecer" style="--retraso:.5s">Primera Comunión <span>2027</span></h1>
+        <p class="banner-sub aparecer" style="--retraso:.8s">
+          Organizamos la celebración completa en La Torre Sala de Eventos, Cartago:
+          decoración, banquete, fotografía y animación para toda la familia.
+        </p>
+        <div class="banner-botones aparecer" style="--retraso:1.1s">
+          <a href="#servicios" class="boton boton-dorado">Ver servicios <i class="bi bi-arrow-down-short"></i></a>
+          <a href="pdf/guia-paquetes-primera-comunion-2027.pdf" target="_blank" class="boton boton-linea">
+            <i class="bi bi-file-earmark-pdf"></i> Guía de paquetes
+          </a>
+        </div>
+      </div>
+
+      <a href="#nosotros" class="indicador" aria-label="Bajar a la siguiente sección"><span></span></a>
+    </section>
+
+    <!-- ================= SECCIÓN 1: NOSOTROS ================= -->
+    <section id="nosotros" class="seccion">
+      <div class="container">
+        <div class="row align-items-center g-5">
+
+          <div class="col-lg-6 revelar desde-izq">
+            <div class="marco-foto">
+              <img src="imagenes/nosotros.jpg" alt="Mesa de postres con arreglos de flores blancas" class="img-fluid">
+              <div class="sello">
+                <strong>12</strong>
+                <span>años celebrando</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6 revelar desde-der">
+            <p class="etiqueta">Quiénes somos</p>
+            <h2 class="titulo">Celebramos con su familia el encuentro con Jesús</h2>
+            <p>
+              En La Torre Sala de Eventos nos especializamos en celebraciones religiosas y familiares.
+              Sabemos que la Primera Comunión es un paso importante en la vida de fe de los niños, por
+              eso cuidamos cada detalle: desde los arreglos florales hasta el recuerdo que se lleva cada invitado.
+            </p>
+            <p>
+              Nuestro salón está ubicado en Cartago, a pocos minutos de las principales parroquias,
+              con parqueo privado, zona verde para fotografías y espacio para hasta 150 personas.
+            </p>
+
+            <div class="row text-center cifras my-4">
+              <div class="col-4">
+                <span class="contador" data-meta="250">0</span><span class="mas">+</span>
+                <p>celebraciones</p>
+              </div>
+              <div class="col-4">
+                <span class="contador" data-meta="150">0</span>
+                <p>invitados</p>
+              </div>
+              <div class="col-4">
+                <span class="contador" data-meta="98">0</span><span class="mas">%</span>
+                <p>familias felices</p>
+              </div>
+            </div>
+
+            <!-- Botón con enlace a documento PDF (elaborado con IA) -->
+            <a href="pdf/guia-paquetes-primera-comunion-2027.pdf" target="_blank" class="boton boton-azul">
+              <i class="bi bi-file-earmark-arrow-down"></i> Descargar guía de paquetes (PDF)
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SECCIÓN 2: SERVICIOS (iconográfica) ================= -->
+    <section id="servicios" class="seccion seccion-azul">
+      <div class="container">
+        <div class="text-center mb-5 revelar">
+          <p class="etiqueta etiqueta-clara">Lo que incluye</p>
+          <h2 class="titulo">Nuestros servicios</h2>
+          <p class="intro">Todo lo necesario para que ustedes solo se preocupen por disfrutar.</p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-6 col-lg-4 revelar" style="--retraso:.05s">
+            <div class="servicio">
+              <div class="rombo"><i class="bi bi-flower2"></i></div>
+              <h3>Decoración</h3>
+              <p>Arreglos florales blancos, mantelería fina y ambientación en blanco y dorado.</p>
+            </div>
+          </div>
+          <div class="col-6 col-lg-4 revelar" style="--retraso:.15s">
+            <div class="servicio">
+              <div class="rombo"><i class="bi bi-egg-fried"></i></div>
+              <h3>Banquete</h3>
+              <p>Menú a escoger con entrada, plato fuerte y bebidas para adultos y niños.</p>
+            </div>
+          </div>
+          <div class="col-6 col-lg-4 revelar" style="--retraso:.25s">
+            <div class="servicio">
+              <div class="rombo"><i class="bi bi-cake2"></i></div>
+              <h3>Mesa de postres</h3>
+              <p>Queque personalizado, cupcakes, galletas decoradas y bocadillos dulces.</p>
+            </div>
+          </div>
+          <div class="col-6 col-lg-4 revelar" style="--retraso:.05s">
+            <div class="servicio">
+              <div class="rombo"><i class="bi bi-camera"></i></div>
+              <h3>Fotografía</h3>
+              <p>Sesión del comulgante y la familia con álbum digital en alta resolución.</p>
+            </div>
+          </div>
+          <div class="col-6 col-lg-4 revelar" style="--retraso:.15s">
+            <div class="servicio">
+              <div class="rombo"><i class="bi bi-music-note-beamed"></i></div>
+              <h3>Música y animación</h3>
+              <p>Música ambiental, juegos y animador para los niños durante la fiesta.</p>
+            </div>
+          </div>
+          <div class="col-6 col-lg-4 revelar" style="--retraso:.25s">
+            <div class="servicio">
+              <div class="rombo"><i class="bi bi-gift"></i></div>
+              <h3>Recuerdos</h3>
+              <p>Rosarios, velas o detalles personalizados con el nombre del niño o niña.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SECCIÓN 3: GALERÍA (fotográfica con transición) ================= -->
+    <section id="galeria" class="seccion">
+      <div class="container">
+        <div class="text-center mb-5 revelar">
+          <p class="etiqueta">Momentos</p>
+          <h2 class="titulo">Galería de celebraciones</h2>
+          <p class="intro">Pase el cursor sobre cada fotografía para ver el detalle.</p>
+        </div>
+
+        <div class="mosaico">
+          <figure class="pieza pieza-1 revelar">
+            <img src="imagenes/galeria-1.jpg" alt="Niña con corona de flores orando durante la misa de Primera Comunión">
+            <figcaption><span>La ceremonia</span><small>Parroquia de Cartago</small></figcaption>
+          </figure>
+          <figure class="pieza pieza-2 revelar" style="--retraso:.1s">
+            <img src="imagenes/galeria-2.jpg" alt="Niña con vestido blanco sosteniendo un rosario">
+            <figcaption><span>En oración</span><small>Preparación del gran día</small></figcaption>
+          </figure>
+          <figure class="pieza pieza-3 revelar" style="--retraso:.2s">
+            <img src="imagenes/galeria-3.jpg" alt="Niña recibiendo la Primera Comunión del sacerdote">
+            <figcaption><span>La comunión</span><small>El encuentro con Jesús</small></figcaption>
+          </figure>
+          <figure class="pieza pieza-4 revelar" style="--retraso:.1s">
+            <img src="imagenes/galeria-4.jpg" alt="Grupo de comulgantes frente al altar">
+            <figcaption><span>Foto grupal</span><small>Con el sacerdote</small></figcaption>
+          </figure>
+          <figure class="pieza pieza-5 revelar" style="--retraso:.2s">
+            <img src="imagenes/galeria-5.jpg" alt="Manos en oración sosteniendo un rosario dorado">
+            <figcaption><span>El rosario</span><small>Recuerdo para toda la vida</small></figcaption>
+          </figure>
+          <figure class="pieza pieza-6 revelar" style="--retraso:.3s">
+            <img src="imagenes/galeria-6.jpg" alt="Mesa de postres y queque de Primera Comunión">
+            <figcaption><span>Mesa de postres</span><small>Dulces para todos</small></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SECCIÓN: VIDEO DE LA EXPERIENCIA ================= -->
+    <section id="experiencia" class="seccion seccion-azul">
+      <div class="container">
+        <div class="row align-items-center g-5">
+
+          <div class="col-lg-5 revelar desde-izq">
+            <p class="etiqueta etiqueta-clara">Viva la experiencia</p>
+            <h2 class="titulo">Un día que se recuerda para siempre</h2>
+            <p class="intro-izq">
+              Desde la misa hasta el almuerzo con la familia: así se vive una Primera Comunión
+              cuando cada detalle está pensado con cariño.
+            </p>
+            <ul class="lista-dorada">
+              <li><i class="bi bi-check2-circle"></i> Coordinación con la hora de la misa</li>
+              <li><i class="bi bi-check2-circle"></i> Ambientación en blanco y dorado</li>
+              <li><i class="bi bi-check2-circle"></i> Fotografía y video de recuerdo</li>
+            </ul>
+          </div>
+
+          <div class="col-lg-7 revelar desde-der">
+            <div class="pantalla" id="pantalla">
+              <video id="video-experiencia" preload="none" playsinline poster="imagenes/video-portada.jpg">
+                <source src="video/primera-comunion.mp4" type="video/mp4">
+                Su navegador no puede reproducir este video.
+              </video>
+              <button class="play" id="btn-play" type="button" aria-label="Reproducir video">
+                <i class="bi bi-play-fill"></i>
+              </button>
+              <span class="duracion"><i class="bi bi-camera-reels"></i> 3:00 min</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SECCIÓN 4: PROGRAMA DEL DÍA ================= -->
+    <section id="programa" class="seccion seccion-marfil">
+      <div class="container">
+        <div class="text-center mb-5 revelar">
+          <p class="etiqueta">Paso a paso</p>
+          <h2 class="titulo">Así será su celebración</h2>
+          <p class="intro">Un programa sugerido de cinco horas que adaptamos a la hora de la misa.</p>
+        </div>
+
+        <ol class="linea-tiempo">
+          <li class="hito revelar desde-izq">
+            <time>1:00 p. m.</time>
+            <h3>Recepción de invitados</h3>
+            <p>Bienvenida con bebidas frías y música instrumental mientras llega la familia.</p>
+          </li>
+          <li class="hito revelar desde-der">
+            <time>1:45 p. m.</time>
+            <h3>Entrada del comulgante</h3>
+            <p>Presentación especial del niño o niña y bendición de los alimentos.</p>
+          </li>
+          <li class="hito revelar desde-izq">
+            <time>2:00 p. m.</time>
+            <h3>Almuerzo</h3>
+            <p>Servicio a la mesa con menú para adultos y menú infantil.</p>
+          </li>
+          <li class="hito revelar desde-der">
+            <time>3:30 p. m.</time>
+            <h3>Queque y fotografías</h3>
+            <p>Partida del queque, fotos familiares y apertura de la mesa de postres.</p>
+          </li>
+          <li class="hito revelar desde-izq">
+            <time>4:00 p. m.</time>
+            <h3>Juegos y despedida</h3>
+            <p>Animación para los niños y entrega de recuerdos a cada invitado.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ================= SECCIÓN 5: TESTIMONIOS ================= -->
+    <section id="testimonios" class="seccion">
+      <div class="container">
+        <div class="text-center mb-5 revelar">
+          <p class="etiqueta">Opiniones</p>
+          <h2 class="titulo">Lo que dicen las familias</h2>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-4 revelar" style="--retraso:.05s">
+            <blockquote class="opinion">
+              <div class="estrellas"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+              <p>"La decoración quedó preciosa y la comida estuvo deliciosa. Mi hija se sintió una princesa todo el día."</p>
+              <footer><span class="inicial">MR</span> María Rodríguez <small>Tres Ríos</small></footer>
+            </blockquote>
+          </div>
+          <div class="col-md-4 revelar" style="--retraso:.15s">
+            <blockquote class="opinion">
+              <div class="estrellas"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+              <p>"Nos ayudaron a coordinar todo con la hora de la misa. Llegamos del templo y todo estaba listo."</p>
+              <footer><span class="inicial">JS</span> José Solano <small>Cartago centro</small></footer>
+            </blockquote>
+          </div>
+          <div class="col-md-4 revelar" style="--retraso:.25s">
+            <blockquote class="opinion">
+              <div class="estrellas"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i></div>
+              <p>"Los niños disfrutaron muchísimo con el animador y las fotos quedaron de recuerdo para siempre."</p>
+              <footer><span class="inicial">AC</span> Ana Calderón <small>Paraíso</small></footer>
+            </blockquote>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SECCIÓN 6: CONTÁCTENOS (informativa, sin formulario) ================= -->
+    <section id="contactenos" class="seccion seccion-azul">
+      <div class="container">
+        <div class="text-center mb-5 revelar">
+          <p class="etiqueta etiqueta-clara">Estamos para servirle</p>
+          <h2 class="titulo">Contáctenos</h2>
+          <p class="intro">Reserve su fecha para mayo, junio o julio de 2027. Los cupos son limitados.</p>
+        </div>
+
+        <div class="row g-4 justify-content-center">
+          <div class="col-12 col-sm-6 col-lg-3 revelar" style="--retraso:.05s">
+            <div class="dato">
+              <i class="bi bi-geo-alt"></i>
+              <h3>Dirección</h3>
+              <p><a href="https://maps.google.com/?cid=3621492797442465239" target="_blank" rel="noopener" class="enlace-dato">La Torre Sala de Eventos<br>Cartago, Costa Rica <i class="bi bi-box-arrow-up-right"></i></a></p>
+            </div>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-3 revelar" style="--retraso:.15s">
+            <div class="dato">
+              <i class="bi bi-telephone"></i>
+              <h3>Teléfono</h3>
+              <p>+506 7167-3713<br>WhatsApp y llamadas</p>
+            </div>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-3 revelar" style="--retraso:.25s">
+            <div class="dato">
+              <i class="bi bi-envelope"></i>
+              <h3>Correo</h3>
+              <p>info@comuniones2027.com</p>
+            </div>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-3 revelar" style="--retraso:.35s">
+            <div class="dato">
+              <i class="bi bi-clock"></i>
+              <h3>Horario</h3>
+              <p>Lun a vie: 9 a. m. – 6 p. m.<br>Sáb: 9 a. m. – 2 p. m.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Redes sociales -->
+        <div class="text-center mt-5 revelar">
+          <p class="mb-3">Síganos en redes sociales</p>
+          <div class="redes">
+            <a href="https://www.facebook.com/latorre.saladeeventos?locale=es_LA" target="_blank" rel="noopener" aria-label="Facebook">
+              <i class="bi bi-facebook"></i>
+            </a>
+            <a href="https://www.instagram.com/explore/locations/208380022901336/la-torre-sala-de-eventos/" target="_blank" rel="noopener" aria-label="Instagram">
+              <i class="bi bi-instagram"></i>
+            </a>
+            <a href="https://wa.me/50671673713?text=Hola,%20quiero%20informaci%C3%B3n%20de%20Primera%20Comuni%C3%B3n%202027" target="_blank" rel="noopener" aria-label="WhatsApp">
+              <i class="bi bi-whatsapp"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================= PIE DE PÁGINA ================= -->
+  <footer class="pie">
+    <div class="container text-center">
+      <img src="imagenes/favicon.png" alt="" width="36" height="36" class="mb-2">
+      <p class="mb-1">Primera Comunión</p>
+    </div>
+  </footer>
+
+  <!-- ================= MÚSICA DE FONDO (Ave María) ================= -->
+  <button id="musica" class="musica" type="button" aria-label="Reproducir música" aria-pressed="false">
+    <i class="bi bi-music-note-beamed"></i>
+    <span class="ecualizador" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+    <span class="musica-texto">Ave María</span>
+  </button>
+  <audio id="audio-fondo" src="audio/ave-maria.mp3" preload="none" loop></audio>
+
+  <!-- ================= BOTÓN SCROLLTOP (anillo de progreso) ================= -->
+  <a href="#inicio" id="subir" class="subir" aria-label="Volver al inicio">
+    <svg viewBox="0 0 52 52" aria-hidden="true">
+      <circle class="pista" cx="26" cy="26" r="23"></circle>
+      <circle class="progreso" cx="26" cy="26" r="23"></circle>
+    </svg>
+    <i class="bi bi-chevron-double-up"></i>
+  </a>
+
+  <!-- Bootstrap JS desde la nube -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- JavaScript propio -->
+  <script src="js/principal.js"></script>
+</body>
+</html>
