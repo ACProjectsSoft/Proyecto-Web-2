@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galería | Essenza Perfumería</title>
+  <meta name="description" content="Galería fotográfica de Essenza Perfumería.">
+
+  <!-- Favicon representativo (frasco de perfume) -->
+  <link rel="icon" href="img/favicon.png" type="image/png">
+
+  <!-- Bootstrap 5 y Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <!-- Google Fonts: Playfair Display (títulos) y Jost (texto) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+
+  <!-- Estilos compilados desde SCSS -->
+  <link rel="stylesheet" href="css/index.css">
+  <!-- Media Queries -->
+  <link rel="stylesheet" href="css/reglas.css">
+</head>
+<body>
+
+  <!-- ================= MENÚ ================= -->
+  <nav class="navbar navbar-expand-xl fixed-top menu" id="menu">
+    <div class="container">
+      <a class="marca" href="index.html">
+        <img src="img/favicon.png" alt="Logo de Essenza Perfumería">
+        <span>ESSENZA<small>PERFUMERÍA</small></span>
+      </a>
+      <button class="menu-toggler d-xl-none" type="button" data-bs-toggle="collapse" data-bs-target="#navegacion"
+        aria-controls="navegacion" aria-expanded="false" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navegacion">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+          <li class="nav-item"><a class="nav-link" href="catalogo.html">Catálogo</a></li>
+          <li class="nav-item"><a class="nav-link" href="sets.html">Sets</a></li>
+          <li class="nav-item"><a class="nav-link" href="guia.html">Guía</a></li>
+          <li class="nav-item"><a class="nav-link activo" aria-current="page" href="galeria.html">Galería</a></li>
+          <li class="nav-item"><a class="nav-link" href="preguntas.html">Preguntas</a></li>
+          <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ================= BANNER WEB ================= -->
+  <header class="banner-pagina banner-pagina--galeria">
+    <p class="ruta" data-anim="arriba"><a href="index.html">Inicio</a> / Galería</p>
+    <h1 data-anim="arriba" style="--retraso:.15s">Galería</h1>
+    <p data-anim="arriba" style="--retraso:.3s">Un recorrido visual por nuestra tienda, nuestras fragancias y sus ingredientes.</p>
+  </header>
+
+  <main>
+    <!-- ================= SECCIÓN FOTOGRÁFICA ================= -->
+    <section class="seccion">
+      <div class="container">
+        <div class="text-center mb-5">
+          <span class="etiqueta" data-anim="arriba">Inspiración</span>
+          <h2 class="titulo" data-anim="arriba">El mundo <em>Essenza</em></h2>
+          <p class="intro" data-anim="arriba">Pase el cursor sobre cada fotografía y haga clic para verla en grande.</p>
+        </div>
+        <div class="galeria">
+          <figure class="foto" data-anim="zoom" style="--retraso:0.00s" data-bs-toggle="modal" data-bs-target="#modalGaleria" data-img="img/ambiente-5.webp" data-titulo="Rituales de belleza">
+            <img src="img/ambiente-5.webp" alt="Rituales de belleza" loading="lazy">
+            <figcaption>Rituales de belleza</figcaption>
+          </figure>
+          <figure class="foto" data-anim="zoom" style="--retraso:0.08s" data-bs-toggle="modal" data-bs-target="#modalGaleria" data-img="img/ambiente-4.webp" data-titulo="El gesto de perfumarse">
+            <img src="img/ambiente-4.webp" alt="El gesto de perfumarse" loading="lazy">
+            <figcaption>El gesto de perfumarse</figcaption>
+          </figure>
+          <figure class="foto" data-anim="zoom" style="--retraso:0.16s" data-bs-toggle="modal" data-bs-target="#modalGaleria" data-img="img/ambiente-8.webp" data-titulo="Clásicos de diseñador">
+            <img src="img/ambiente-8.webp" alt="Clásicos de diseñador" loading="lazy">
+            <figcaption>Clásicos de diseñador</figcaption>
+          </figure>
+          <figure class="foto" data-anim="zoom" style="--retraso:0.24s" data-bs-toggle="modal" data-bs-target="#modalGaleria" data-img="img/ambiente-10.webp" data-titulo="Intensidad masculina">
+            <img src="img/ambiente-10.webp" alt="Intensidad masculina" loading="lazy">
+            <figcaption>Intensidad masculina</figcaption>
+          </figure>
+          <figure class="foto" data-anim="zoom" style="--retraso:0.32s" data-bs-toggle="modal" data-bs-target="#modalGaleria" data-img="img/ambiente-9.webp" data-titulo="Pasión en rojo">
+            <img src="img/ambiente-9.webp" alt="Pasión en rojo" loading="lazy">
+            <figcaption>Pasión en rojo</figcaption>
+          </figure>
+          <figure class="foto" data-anim="zoom" style="--retraso:0.40s" data-bs-toggle="modal" data-bs-target="#modalGaleria" data-img="img/ambiente-11.webp" data-titulo="Luz de verano">
+            <img src="img/ambiente-11.webp" alt="Luz de verano" loading="lazy">
+            <figcaption>Luz de verano</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion seccion--oscura text-center">
+      <div class="container" data-anim="zoom">
+        <span class="etiqueta">Síganos</span>
+        <h2 class="titulo">Comparta su aroma con <em>#EssenzaCR</em></h2>
+        <p class="intro mb-4">Etiquétenos en sus fotos y aparezca en nuestra galería.</p>
+        <a href="https://www.instagram.com/perfumania_cr/?hl=es" target="_blank" rel="noopener" class="btn-linea"><i class="bi bi-instagram"></i> Ir a Instagram</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= MODAL DE GALERÍA ================= -->
+  <div class="modal fade modal-galeria" id="modalGaleria" tabindex="-1" aria-label="Fotografía ampliada" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-xl">
+      <div class="modal-content text-center">
+        <button type="button" class="btn-close btn-close-white ms-auto mb-2" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        <img id="galeriaImg" src="" alt="" class="img-fluid mx-auto">
+        <p id="galeriaTitulo" class="text-white mt-3 mb-0" style="font-family:'Playfair Display',serif;font-size:1.3rem"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= PIE DE PÁGINA ================= -->
+  <footer class="pie">
+    <div class="container">
+      <div class="row gx-4 gy-5">
+        <div class="col-lg-4">
+          <a class="marca d-inline-flex align-items-center gap-2 text-decoration-none mb-3" href="index.html">
+            <img src="img/favicon.png" alt="" width="40" height="40">
+            <span style="font-family:'Playfair Display',serif;font-size:1.5rem;color:#fff;letter-spacing:.08em">ESSENZA</span>
+          </a>
+          <p>Perfumes árabes, oud y fragancias de diseñador, con asesoría personalizada en Multiplaza Escazú.</p>
+          <div class="redes">
+            <a href="https://www.facebook.com/profile.php?id=61593770634045&amp;locale=es_LA" target="_blank" rel="noopener" aria-label="Facebook" data-bs-toggle="tooltip" data-bs-title="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="https://www.instagram.com/perfumania_cr/?hl=es" target="_blank" rel="noopener" aria-label="Instagram" data-bs-toggle="tooltip" data-bs-title="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="https://www.tiktok.com/@perfumania.cr" target="_blank" rel="noopener" aria-label="TikTok" data-bs-toggle="tooltip" data-bs-title="TikTok"><i class="bi bi-tiktok"></i></a>
+          </div>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h5>Tienda</h5>
+          <ul>
+            <li><a href="catalogo.html">Catálogo</a></li>
+            <li><a href="sets.html">Sets de regalo</a></li>
+            <li><a href="galeria.html">Galería</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h5>Ayuda</h5>
+          <ul>
+            <li><a href="guia.html">Guía de fragancias</a></li>
+            <li><a href="preguntas.html">Preguntas</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-4">
+          <h5>Visítenos</h5>
+          <ul>
+            <li><i class="bi bi-geo-alt me-2"></i>Multiplaza Escazú, San José</li>
+            <li><i class="bi bi-telephone me-2"></i>+506 7167-3713</li>
+            <li><i class="bi bi-envelope me-2"></i>hola@essenzacr.com</li>
+            <li><i class="bi bi-clock me-2"></i>Lun a dom · 10:00 a. m. – 9:00 p. m.</li>
+          </ul>
+        </div>
+      </div>
+      <p class="derechos">Essenza Perfumería</p>
+    </div>
+  </footer>
+
+  <!-- ================= CHAT WHATSAPP ================= -->
+  <a href="https://wa.me/50671673713?text=Hola%20Essenza,%20quiero%20informaci%C3%B3n%20sobre%20sus%20perfumes" class="whatsapp" target="_blank" rel="noopener"
+    aria-label="Escribir por WhatsApp" data-bs-toggle="tooltip" data-bs-placement="right" data-bs-title="¿Le asesoramos por WhatsApp?">
+    <i class="bi bi-whatsapp"></i>
+  </a>
+
+  <!-- ================= SCROLLTOP ================= -->
+  <a href="#" class="subir" id="subir" aria-label="Volver arriba"><i class="bi bi-arrow-up"></i></a>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/principal.js"></script>
+</body>
+</html>

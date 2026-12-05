@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guía de fragancias | Essenza Perfumería</title>
+  <meta name="description" content="Aprenda sobre familias olfativas y concentraciones de perfume.">
+
+  <!-- Favicon representativo (frasco de perfume) -->
+  <link rel="icon" href="img/favicon.png" type="image/png">
+
+  <!-- Bootstrap 5 y Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <!-- Google Fonts: Playfair Display (títulos) y Jost (texto) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+
+  <!-- Estilos compilados desde SCSS -->
+  <link rel="stylesheet" href="css/index.css">
+  <!-- Media Queries -->
+  <link rel="stylesheet" href="css/reglas.css">
+</head>
+<body>
+
+  <!-- ================= MENÚ ================= -->
+  <nav class="navbar navbar-expand-xl fixed-top menu" id="menu">
+    <div class="container">
+      <a class="marca" href="index.html">
+        <img src="img/favicon.png" alt="Logo de Essenza Perfumería">
+        <span>ESSENZA<small>PERFUMERÍA</small></span>
+      </a>
+      <button class="menu-toggler d-xl-none" type="button" data-bs-toggle="collapse" data-bs-target="#navegacion"
+        aria-controls="navegacion" aria-expanded="false" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navegacion">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+          <li class="nav-item"><a class="nav-link" href="catalogo.html">Catálogo</a></li>
+          <li class="nav-item"><a class="nav-link" href="sets.html">Sets</a></li>
+          <li class="nav-item"><a class="nav-link activo" aria-current="page" href="guia.html">Guía</a></li>
+          <li class="nav-item"><a class="nav-link" href="galeria.html">Galería</a></li>
+          <li class="nav-item"><a class="nav-link" href="preguntas.html">Preguntas</a></li>
+          <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ================= BANNER WEB ================= -->
+  <header class="banner-pagina banner-pagina--guia">
+    <p class="ruta" data-anim="arriba"><a href="index.html">Inicio</a> / Guía de fragancias</p>
+    <h1 data-anim="arriba" style="--retraso:.15s">Guía de fragancias</h1>
+    <p data-anim="arriba" style="--retraso:.3s">Todo lo que necesita saber para elegir el perfume ideal.</p>
+  </header>
+
+  <main>
+    <!-- ================= FAMILIAS OLFATIVAS (formas clip-path) ================= -->
+    <section class="seccion">
+      <div class="container">
+        <div class="text-center mb-5">
+          <span class="etiqueta" data-anim="arriba">Familias olfativas</span>
+          <h2 class="titulo" data-anim="arriba">¿Qué tipo de aroma <em>le gusta?</em></h2>
+          <p class="intro" data-anim="arriba">Cada perfume pertenece a una familia según sus ingredientes principales.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-6 col-lg-3" data-anim="zoom" style="--retraso:0.00s">
+            <div class="familia familia--frescas">
+              <div class="foto"><img src="img/pacific-rayhaan.webp" alt="Ingredientes de la familia frescas" loading="lazy"></div>
+              <h3>Frescas</h3>
+              <p class="small">Cítricas y marinas: bergamota, limón, notas acuáticas. Ideales para el día y el calor.</p>
+            </div>
+          </div>
+          <div class="col-6 col-lg-3" data-anim="zoom" style="--retraso:0.12s">
+            <div class="familia familia--florales">
+              <div class="foto"><img src="img/oud-attar-rosas.webp" alt="Ingredientes de la familia florales" loading="lazy"></div>
+              <h3>Florales</h3>
+              <p class="small">Románticas: rosa de Taif, jazmín, azahar. La rosa es la reina de la perfumería árabe.</p>
+            </div>
+          </div>
+          <div class="col-6 col-lg-3" data-anim="zoom" style="--retraso:0.24s">
+            <div class="familia familia--amaderadas">
+              <div class="foto"><img src="img/madera-oud.webp" alt="Ingredientes de la familia amaderadas" loading="lazy"></div>
+              <h3>Amaderadas</h3>
+              <p class="small">Elegantes y cálidas: oud, sándalo, cedro. El oud es la madera más preciada del mundo.</p>
+            </div>
+          </div>
+          <div class="col-6 col-lg-3" data-anim="zoom" style="--retraso:0.36s">
+            <div class="familia familia--orientales">
+              <div class="foto"><img src="img/badri-saffron.webp" alt="Ingredientes de la familia orientales" loading="lazy"></div>
+              <h3>Orientales</h3>
+              <p class="small">Intensas y sensuales: azafrán, ámbar, vainilla. Para quienes quieren dejar huella.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PIRÁMIDE OLFATIVA ================= -->
+    <section class="seccion seccion--champagne">
+      <div class="container">
+        <div class="row g-5 align-items-center">
+          <div class="col-lg-6" data-anim="izquierda">
+            <span class="etiqueta">Cómo funciona un perfume</span>
+            <h2 class="titulo">La pirámide <em>olfativa</em></h2>
+            <p>Un perfume no huele igual de principio a fin. Se descubre en tres etapas:</p>
+            <p><strong>Notas de salida:</strong> lo primero que se percibe, duran unos 15 minutos.<br>
+               <strong>Notas de corazón:</strong> la personalidad del perfume, de 2 a 4 horas.<br>
+               <strong>Notas de fondo:</strong> las que permanecen en la piel durante todo el día.</p>
+          </div>
+          <div class="col-lg-6" data-anim="derecha">
+            <div class="piramide">
+              <div class="nivel salida"><strong>Salida</strong><span>Cítricos · Hierbas</span></div>
+              <div class="nivel corazon"><strong>Corazón</strong><span>Flores · Frutas · Especias</span></div>
+              <div class="nivel fondo"><strong>Fondo</strong><span>Maderas · Ámbar · Almizcle · Vainilla</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONCENTRACIONES (cuadro de lista + popover) ================= -->
+    <section class="seccion">
+      <div class="container">
+        <div class="row g-5 align-items-center">
+          <div class="col-lg-5" data-anim="izquierda">
+            <span class="etiqueta">Concentraciones</span>
+            <h2 class="titulo">¿Cuánto <em>dura</em> un perfume?</h2>
+            <p>La duración depende de la concentración de esencia. Toque el ícono <i class="bi bi-question-circle text-body-secondary"></i> de cada tipo para ver un consejo.</p>
+          </div>
+          <div class="col-lg-7" data-anim="derecha">
+            <ul class="list-group lista-servicios">
+              <li class="list-group-item active"><span><i class="bi bi-droplet-half"></i>Tipo</span><span>Esencia · Duración</span></li>
+              <li class="list-group-item"><span><i class="bi bi-droplet"></i>Eau de Cologne
+                <button type="button" class="ayuda" data-bs-toggle="popover" data-bs-trigger="focus" data-bs-title="Eau de Cologne" data-bs-content="Muy ligera. Ideal para después del ejercicio o para refrescarse." aria-label="Consejo"><i class="bi bi-question-circle"></i></button></span>
+                <span class="badge rounded-pill">2–4 % · 2 h</span></li>
+              <li class="list-group-item"><span><i class="bi bi-droplet"></i>Eau de Toilette
+                <button type="button" class="ayuda" data-bs-toggle="popover" data-bs-trigger="focus" data-bs-title="Eau de Toilette" data-bs-content="La más versátil. Perfecta para la oficina y el uso diario." aria-label="Consejo"><i class="bi bi-question-circle"></i></button></span>
+                <span class="badge rounded-pill">5–15 % · 4 h</span></li>
+              <li class="list-group-item"><span><i class="bi bi-droplet-fill"></i>Eau de Parfum
+                <button type="button" class="ayuda" data-bs-toggle="popover" data-bs-trigger="focus" data-bs-title="Eau de Parfum" data-bs-content="Más intensa y duradera. Recomendada para la tarde y la noche." aria-label="Consejo"><i class="bi bi-question-circle"></i></button></span>
+                <span class="badge rounded-pill">15–20 % · 6–8 h</span></li>
+              <li class="list-group-item"><span><i class="bi bi-gem"></i>Parfum / Extrait
+                <button type="button" class="ayuda" data-bs-toggle="popover" data-bs-trigger="focus" data-bs-title="Parfum" data-bs-content="La máxima concentración. Bastan 1 o 2 aplicaciones en puntos de pulso." aria-label="Consejo"><i class="bi bi-question-circle"></i></button></span>
+                <span class="badge rounded-pill">20–30 % · 12 h</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= PIE DE PÁGINA ================= -->
+  <footer class="pie">
+    <div class="container">
+      <div class="row gx-4 gy-5">
+        <div class="col-lg-4">
+          <a class="marca d-inline-flex align-items-center gap-2 text-decoration-none mb-3" href="index.html">
+            <img src="img/favicon.png" alt="" width="40" height="40">
+            <span style="font-family:'Playfair Display',serif;font-size:1.5rem;color:#fff;letter-spacing:.08em">ESSENZA</span>
+          </a>
+          <p>Perfumes árabes, oud y fragancias de diseñador, con asesoría personalizada en Multiplaza Escazú.</p>
+          <div class="redes">
+            <a href="https://www.facebook.com/profile.php?id=61593770634045&amp;locale=es_LA" target="_blank" rel="noopener" aria-label="Facebook" data-bs-toggle="tooltip" data-bs-title="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="https://www.instagram.com/perfumania_cr/?hl=es" target="_blank" rel="noopener" aria-label="Instagram" data-bs-toggle="tooltip" data-bs-title="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="https://www.tiktok.com/@perfumania.cr" target="_blank" rel="noopener" aria-label="TikTok" data-bs-toggle="tooltip" data-bs-title="TikTok"><i class="bi bi-tiktok"></i></a>
+          </div>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h5>Tienda</h5>
+          <ul>
+            <li><a href="catalogo.html">Catálogo</a></li>
+            <li><a href="sets.html">Sets de regalo</a></li>
+            <li><a href="galeria.html">Galería</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h5>Ayuda</h5>
+          <ul>
+            <li><a href="guia.html">Guía de fragancias</a></li>
+            <li><a href="preguntas.html">Preguntas</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-4">
+          <h5>Visítenos</h5>
+          <ul>
+            <li><i class="bi bi-geo-alt me-2"></i>Multiplaza Escazú, San José</li>
+            <li><i class="bi bi-telephone me-2"></i>+506 7167-3713</li>
+            <li><i class="bi bi-envelope me-2"></i>hola@essenzacr.com</li>
+            <li><i class="bi bi-clock me-2"></i>Lun a dom · 10:00 a. m. – 9:00 p. m.</li>
+          </ul>
+        </div>
+      </div>
+      <p class="derechos">Essenza Perfumería</p>
+    </div>
+  </footer>
+
+  <!-- ================= CHAT WHATSAPP ================= -->
+  <a href="https://wa.me/50671673713?text=Hola%20Essenza,%20quiero%20informaci%C3%B3n%20sobre%20sus%20perfumes" class="whatsapp" target="_blank" rel="noopener"
+    aria-label="Escribir por WhatsApp" data-bs-toggle="tooltip" data-bs-placement="right" data-bs-title="¿Le asesoramos por WhatsApp?">
+    <i class="bi bi-whatsapp"></i>
+  </a>
+
+  <!-- ================= SCROLLTOP ================= -->
+  <a href="#" class="subir" id="subir" aria-label="Volver arriba"><i class="bi bi-arrow-up"></i></a>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/principal.js"></script>
+</body>
+</html>

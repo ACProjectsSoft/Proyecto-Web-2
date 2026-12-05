@@ -1,0 +1,289 @@
+// =========================================================
+// REGLAS — Media Queries (se compila a css/reglas.css)
+// Revisión principal: Samsung Galaxy S8 (360 x 740)
+// =========================================================
+@use "variables" as *;
+@use "funciones" as *;
+
+// ---------- Laptops pequeñas (≤ 1199px): menú hamburguesa ----------
+@media (max-width: $bp-xl) {
+  .menu {
+    background: $carbon;
+
+    &.solido {
+      background: $carbon;
+    }
+
+
+    .navbar-collapse {
+      margin-top: rem(12);
+      padding: rem(10) rem(6) rem(18);
+      border-top: 1px solid transparente($oro-rosa, 0.3);
+    }
+
+    .nav-link {
+      padding: rem(12) 0 !important;
+      border-bottom: 1px solid transparente($blanco, 0.06);
+
+      &::after {
+        left: 0;
+        right: auto;
+        width: 36px;
+      }
+    }
+  }
+}
+
+// ---------- Tablets (≤ 991px) ----------
+@media (max-width: $bp-lg) {
+
+  .titulo {
+    font-size: rem(38);
+  }
+
+  .carrusel-full .carousel-caption {
+    h1, h2 {
+      font-size: rem(48);
+    }
+  }
+
+  .banner-pagina h1 {
+    font-size: rem(46);
+  }
+
+  .formas {
+    height: 440px;
+    margin-bottom: rem(30);
+  }
+
+  .plan--destacado {
+    transform: none;
+
+    &:hover {
+      transform: translateY(-8px);
+    }
+  }
+
+  .galeria {
+    grid-template-columns: repeat(2, 1fr);
+    grid-auto-rows: 200px;
+
+    .foto {
+      &:nth-child(1) { grid-column: span 2; grid-row: span 1; }
+      &:nth-child(4) { grid-row: span 1; }
+      &:nth-child(6) { grid-column: span 2; }
+    }
+  }
+}
+
+// ---------- Tablets verticales (≤ 767px) ----------
+@media (max-width: $bp-md) {
+  .seccion {
+    padding: rem(70) 0;
+  }
+
+  .modal-producto .modal-foto {
+    min-height: 260px;
+  }
+
+  .mapa-full iframe {
+    height: 380px;
+  }
+}
+
+// ---------- Celulares — Samsung Galaxy S8 (≤ 575px) ----------
+@media (max-width: $bp-sm) {
+  body {
+    font-size: rem(15);
+  }
+
+  .titulo {
+    font-size: rem(30);
+  }
+
+  .intro {
+    font-size: rem(16);
+  }
+
+  .menu .marca {
+    img {
+      width: 36px;
+      height: 36px;
+    }
+
+    span {
+      font-size: rem(21);
+    }
+  }
+
+  .carrusel-full {
+    .carousel-item {
+      height: 88vh;
+      min-height: 520px;
+
+      &::after {
+        background: linear-gradient(transparente($carbon, 0.35), transparente($carbon, 0.85));
+      }
+    }
+
+    .carousel-caption {
+      left: 6%;
+      right: 6%;
+      top: auto;
+      bottom: 12%;
+      transform: none;
+      text-align: center;
+
+      h1, h2 {
+        font-size: rem(34);
+      }
+
+      p {
+        font-size: rem(15);
+      }
+    }
+  }
+
+  .banner-pagina {
+    min-height: 48vh;
+    padding-bottom: rem(80);
+    clip-path: polygon(0 0, 100% 0, 100% 90%, 50% 100%, 0 90%);
+
+    h1 {
+      font-size: rem(34);
+    }
+
+    p {
+      font-size: rem(15);
+    }
+  }
+
+  .btn-essenza,
+  .btn-oscuro,
+  .btn-linea,
+  .btn-linea-oscura {
+    padding: rem(11) rem(22);
+    font-size: rem(14);
+  }
+
+  .beneficio {
+    padding: rem(26) rem(14);
+
+    .icono {
+      width: 64px;
+      height: 64px;
+      font-size: rem(26);
+    }
+
+    h3 {
+      font-size: rem(18);
+    }
+
+    p {
+      font-size: rem(13);
+    }
+  }
+
+  .formas {
+    height: 330px;
+  }
+
+  .cifra strong {
+    font-size: rem(36);
+  }
+
+  .filtros button {
+    padding: rem(7) rem(15);
+    font-size: rem(13);
+  }
+
+  .producto .datos {
+    padding: rem(14);
+
+    h3 {
+      font-size: rem(17);
+    }
+
+    .precio {
+      font-size: rem(18);
+    }
+  }
+
+  // En pantallas táctiles el botón "Ver" siempre se muestra
+  .producto .foto .ver {
+    transform: translate(-50%, 0);
+    padding: rem(6) rem(14);
+    font-size: rem(12);
+  }
+
+  .modal-producto .modal-body {
+    padding: rem(24);
+  }
+
+  .plan .monto {
+    font-size: rem(36);
+  }
+
+  .familia .foto {
+    width: 150px;
+    height: 150px;
+  }
+
+  .piramide {
+    .salida { height: 120px; padding-top: 44px; width: 64%; }
+    .corazon,
+    .fondo { height: 96px; }
+
+    .nivel strong { font-size: rem(16); }
+    .nivel span { font-size: rem(11); }
+  }
+
+  .galeria {
+    grid-auto-rows: 150px;
+    gap: rem(8);
+
+    .foto {
+      img {
+        filter: none;
+      }
+
+      figcaption {
+        transform: none;
+        font-size: rem(15);
+        padding: rem(24) rem(12) rem(10);
+      }
+    }
+  }
+
+  .formulario {
+    padding: rem(24) rem(18);
+  }
+
+  .mapa-full iframe {
+    height: 320px;
+  }
+
+  .whatsapp {
+    left: 14px;
+    bottom: 14px;
+    width: 54px;
+    height: 54px;
+    font-size: rem(26);
+  }
+
+  .subir {
+    right: 14px;
+    bottom: 14px;
+    width: 46px;
+    height: 46px;
+  }
+}
+
+// ---------- Accesibilidad: usuarios que prefieren menos movimiento ----------
+@media (prefers-reduced-motion: reduce) {
+  [data-anim] {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
